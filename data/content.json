@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "name": "Prakash Lal",
+    "title": "Frontend Specialist",
+    "bio": "Digital experience in Web Development, and an innate ability to change the experience of any web portal. My programming skills and love for the digital world has shaped me into a developer par excellence who can reach the user's expectation using webology.",
+    "email": "prakashlal@live.com",
+    "profileImage": "/images/prakash_lal.jpg",
+    "resumePdf": "/docs/Prakash_Lal_v3.0.pdf",
+    "vcfFile": "/docs/Prakash_Lal.vcf"
+  },
+  "social": [
+    {
+      "id": "linkedin",
+      "icon": "fab fa-linkedin",
+      "url": "https://www.linkedin.com/in/prakashlal/",
+      "label": "LinkedIn"
+    },
+    {
+      "id": "github",
+      "icon": "fab fa-github-square",
+      "url": "https://github.com/iprakashlal",
+      "label": "GitHub"
+    },
+    {
+      "id": "email",
+      "icon": "fas fa-envelope-square",
+      "url": "mailto:prakashlal@live.com",
+      "label": "Email"
+    },
+    {
+      "id": "facebook",
+      "icon": "fab fa-facebook-square",
+      "url": "https://www.facebook.com/iamprakashlal",
+      "label": "Facebook"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "label": "Biometric system",
+      "keyTechs": ["PHP, file system", "MySQL", "Web application", "Process analysis workflow"],
+      "techSkills": ["Web framework", "ASP.net", "HTML/CSS/Jquery"],
+      "description": "Our objective was to handle the vigorous management of profiles being registered to an entity",
+      "projectLink": "#soon",
+      "ctaButton": "Coming soon"
+    },
+    {
+      "id": 2,
+      "label": "Cura",
+      "keyTechs": ["PHP, file system", "MySQL", "HTML, CSS"],
+      "techSkills": ["Data table", "Server management"],
+      "description": "Our objective was to handle the vigorous management of profiles being registered to an entity",
+      "projectLink": "#soon",
+      "ctaButton": "Coming soon"
+    },
+    {
+      "id": 3,
+      "label": "Attendance recorder",
+      "keyTechs": ["PHP", "MySQL", "Bootstrap framework", "HTML, CSS"],
+      "techSkills": ["Data table", "MVC framework"],
+      "description": "Our objective was to handle the vigorous management of profiles being registered to an entity",
+      "projectLink": "#soon",
+      "ctaButton": "Coming soon"
+    },
+    {
+      "id": 4,
+      "label": "V. K. Lalco Pvt. Ltd.",
+      "keyTechs": ["PHP", "MySQL", "Bootstrap framework", "HTML, CSS", "Magento", "Drupal"],
+      "techSkills": ["E-commerce", "payment gateways", "E-commerce process flow", "Google analytic management"],
+      "description": "My objective was to handle the E-commerce site & its backend/frontend engine",
+      "projectLink": "#soon",
+      "ctaButton": "Coming soon"
+    },
+    {
+      "id": 5,
+      "label": "Mindcraft Software Pvt. Ltd.",
+      "keyTechs": ["IntelliJ", "ASP.net", "Foundation & Bootstrap framework", "Meteor & Node & Angular JS", "Mongo DB", "Core CSS"],
+      "techSkills": ["Core frontend specialist", "Frontend with Java integration", "SVN services"],
+      "description": "My objective was to handle the core frontend development on banking & medical sector applications",
+      "projectLink": "#soon",
+      "ctaButton": "Coming soon"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "score": 85,
+      "label": "Flex Box"
+    },
+    {
+      "id": 2,
+      "score": 90,
+      "label": "CSS Box"
+    },
+    {
+      "id": 3,
+      "score": 80,
+      "label": "HTML/CSS"
+    },
+    {
+      "id": 4,
+      "score": 80,
+      "label": "Agile Development Method"
+    },
+    {
+      "id": 5,
+      "score": 75,
+      "label": "GIT/SVN"
+    },
+    {
+      "id": 6,
+      "score": 80,
+      "label": "JavaScript - core UI enabled"
+    }
+  ],
+  "subSkills": [
+    {
+      "id": 1,
+      "score": 70,
+      "label": "Logic programming"
+    },
+    {
+      "id": 2,
+      "score": 70,
+      "label": "JS prototypal inheritance"
+    },
+    {
+      "id": 3,
+      "score": 75,
+      "label": "Web performance analysis"
+    },
+    {
+      "id": 4,
+      "score": 60,
+      "label": "Meteor/Angular JS"
+    },
+    {
+      "id": 5,
+      "score": 80,
+      "label": "Grid Layout Development"
+    },
+    {
+      "id": 6,
+      "score": 75,
+      "label": "Object oriented programming"
+    },
+    {
+      "id": 7,
+      "score": 70,
+      "label": "Analytics"
+    },
+    {
+      "id": 8,
+      "score": 75,
+      "label": "Adobe Photoshop/Illustrator/Animate/After Effects"
+    },
+    {
+      "id": 9,
+      "score": 70,
+      "label": "Content management system"
+    },
+    {
+      "id": 10,
+      "score": 75,
+      "label": "Cvent/Eloqua"
+    },
+    {
+      "id": 11,
+      "score": 70,
+      "label": "AEM Frontend"
+    }
+  ]
+}

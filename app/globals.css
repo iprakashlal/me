@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+* {
+  font-family: Quicksand, sans-serif;
+  transition: 0.4s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-gray-800;
+}
+
+/* Sky zone gradient */
+.sky-zone {
+  background: linear-gradient(180deg, #0097A7, #006064);
+}
+
+/* Hero section animations */
+.hero-section {
+  @apply fixed w-full top-0 bottom-0 overflow-hidden;
+  perspective: 1000px;
+}
+
+/* Name zone styling */
+.name-zone {
+  @apply text-9xl font-thin text-gray-100 text-center relative z-10;
+  text-shadow: -1px 0 2px #000;
+  opacity: 0.1;
+  margin: 9% auto;
+}
+
+/* Profile picture with 3D effect */
+.picture-zone {
+  @apply absolute w-full z-40 transition-all duration-500;
+  top: 60vh;
+  left: 0;
+  right: 0;
+  transform-style: preserve-3d;
+}
+
+.picture-zone.locate {
+  @apply top-0;
+  transition: all 0.5s ease;
+}
+
+.image-holder {
+  @apply w-40 h-40 rounded-full mx-auto bg-black transition-all duration-500 shadow-2xl cursor-pointer;
+  background-image: url('/images/prakash_lal.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.picture-zone.locate .image-holder {
+  @apply w-32 h-32 shadow-none;
+  filter: grayscale(1);
+}
+
+/* Navbar styling */
+.navbar {
+  @apply fixed top-0 w-full z-30 transition-all duration-500 pointer-events-none;
+  padding: 10px;
+}
+
+.navbar.update {
+  @apply bg-background transition-colors duration-500;
+}
+
+.navbar-brand {
+  @apply text-primary font-normal text-base tracking-wider;
+}
+
+.active-nav {
+  @apply max-w-3xl mx-auto p-4 bg-white rounded-full absolute right-0 left-0 top-1/2 transform -translate-y-1/2 h-14 pointer-events-auto transition-all duration-500;
+  overflow: hidden;
+}
+
+/* Section styling */
+.section {
+  @apply w-full absolute top-0 bottom-0 left-0 right-0 z-10 transition-all duration-1000 pointer-events-none;
+  padding: 60px 30px;
+  margin-top: 94vh;
+  perspective: 400px;
+}
+
+.section.visible {
+  @apply pointer-events-auto;
+  margin-top: 10vh;
+}
+
+.section.visible .section-content {
+  display: block !important;
+  pointer-events: auto !important;
+}
+
+.section-content {
+  @apply hidden;
+  background: linear-gradient(180deg, #a8b1b5, #90a4aedb), url(/images/tabBG.png);
+  height: 100%;
+  border-radius: 20px 20px 0 0;
+  overflow: overlay;
+}
+
+/* Cards */
+.project-card {
+  @apply bg-surface-light rounded-2xl p-3 relative cursor-pointer transition-all duration-300 h-80;
+  box-shadow: 10px -10px 10px #00000024;
+  background-image: linear-gradient(180deg, #fff 60%, transparent);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position-y: bottom;
+  background-blend-mode: color-burn;
+}
+
+.project-card h5 {
+  @apply border-b border-accent pb-3;
+}
+
+.project-card.expanded {
+  @apply max-w-4xl absolute top-0 bottom-0 left-0 right-0 z-20 mx-auto my-20 h-auto w-4/5;
+  box-shadow: -10px 10px 0 #00000024;
+  background-image: none;
+}
+
+/* Skill circles */
+.skill-stack {
+  @apply mx-auto h-fit transition-all duration-1000;
+}
+
+.circle-meter {
+  @apply transition-all duration-1000;
+}
+
+.circle-meter circle.front {
+  stroke: #292f54;
+  fill: transparent;
+  stroke-dasharray: 251;
+  stroke-dashoffset: 251;
+  transition: stroke-dashoffset 1s cubic-bezier(0.085, 0.805, 0.215, 0.935);
+  stroke-linecap: round;
+}
+
+.circle-meter circle.back {
+  stroke: #fbfbfb;
+  fill: transparent;
+}
+
+.skill-section.touch .circle-meter {
+  animation: spin 1s ease-out forwards;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Contact card */
+.contact-card {
+  @apply max-w-sm h-52 w-80 mx-auto bg-surface rounded-lg shadow-2xl;
+  transform-style: preserve-3d;
+  transition: all 1s ease;
+}
+
+.contact-card.touch {
+  @apply h-full;
+}
+
+/* Close button */
+.close-btn {
+  @apply absolute top-0 right-16 bg-background rounded-b-lg cursor-pointer pointer-events-auto font-normal text-lg text-center px-4 py-2 text-black z-0 transition-all duration-1000;
+}
+
+#masterID.open-files .close-btn {
+  @apply top-14 z-10;
+}
+
+/* Mobile nav */
+.mobile-nav {
+  @apply hidden;
+}
+
+/* Overlay */
+.overlay-blur {
+  @apply fixed inset-0 bg-black/30 z-10 rounded-lg;
+  display: none;
+}
+
+/* Loader */
+.loader {
+  @apply fixed inset-0 flex items-center justify-center bg-white z-50 text-2xl font-bold;
+}
+
+.loader.hide {
+  @apply hidden;
+}
+
+/* Comment button */
+.comment-btn {
+  @apply fixed bottom-2.5 right-2.5 font-normal p-3 px-6 bg-white rounded-full text-lg cursor-pointer z-20;
+  background-image: url('/images/animated-comment-icon.gif');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left;
+  padding-left: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .name-zone {
+    @apply text-6xl;
+  }
+
+  .mobile-nav {
+    @apply block;
+  }
+
+  .section-before {
+    @apply hidden;
+  }
+
+  .project-card.expanded {
+    @apply max-w-full w-full mx-0 my-10;
+  }
+}
