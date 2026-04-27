@@ -14,14 +14,15 @@ export function ContactSection({ data }: ContactSectionProps) {
 
     if (!contactFrame || !contactCard || !socialSlice) return
 
-    const handleMouseMove = (e: MouseEvent) => {
-      const xAxis = ((window.innerWidth / 2) - e.pageX) / 40
-      const yAxis = ((window.innerHeight / 2) - e.pageY) / 40
+    const handleMouseMove = (e: Event) => {
+      const mouseEvent = e as MouseEvent
+      const xAxis = ((window.innerWidth / 2) - mouseEvent.pageX) / 40
+      const yAxis = ((window.innerHeight / 2) - mouseEvent.pageY) / 40
       ;(contactCard as HTMLElement).style.transform = `rotateX(${yAxis}deg) rotateY(${xAxis}deg)`
       ;(socialSlice as HTMLElement).style.transform = `translateZ(100px)`
     }
 
-    const handleMouseLeave = () => {
+    const handleMouseLeave = (e: Event) => {
       ;(contactCard as HTMLElement).style.transform = `rotateX(0deg) rotateY(0deg)`
       ;(socialSlice as HTMLElement).style.transform = `translateZ(0px)`
     }

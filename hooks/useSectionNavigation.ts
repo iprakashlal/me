@@ -9,24 +9,24 @@ export function useSectionNavigation() {
     // Project buttons
     const projectBtns = document.querySelectorAll('.entity-project-btn')
     projectBtns.forEach(btn => {
-      btn.addEventListener('click', () => openSection('entityProject'))
+      btn.addEventListener('click', () => handleOpenSection('entityProject'))
     })
 
     // Skill buttons
     const skillBtns = document.querySelectorAll('.entity-skill-btn')
     skillBtns.forEach(btn => {
-      btn.addEventListener('click', () => openSection('entitySkill'))
+      btn.addEventListener('click', () => handleOpenSection('entitySkill'))
     })
 
     // Contact buttons
     const contactBtns = document.querySelectorAll('.entity-contact-btn')
     contactBtns.forEach(btn => {
-      btn.addEventListener('click', () => openSection('entityContact'))
+      btn.addEventListener('click', () => handleOpenSection('entityContact'))
     })
 
     // Close button
     const closeBtn = document.querySelector('.close-btn')
-    closeBtn?.addEventListener('click', () => closeSection())
+    closeBtn?.addEventListener('click', () => handleCloseSection())
 
     return () => {
       projectBtns.forEach(btn => {
@@ -42,7 +42,7 @@ export function useSectionNavigation() {
     }
   }, [])
 
-  const openSection = (sectionId: string) => {
+  const handleOpenSection = (sectionId: string) => {
     const navbar = document.getElementById('navbar')
     const profilePic = document.getElementById('profilePic')
     const titleName = document.getElementById('titleName')
@@ -69,7 +69,7 @@ export function useSectionNavigation() {
     setOpenSection(sectionId)
   }
 
-  const closeSection = () => {
+  const handleCloseSection = () => {
     const navbar = document.getElementById('navbar')
     const profilePic = document.getElementById('profilePic')
     const titleName = document.getElementById('titleName')
@@ -90,5 +90,5 @@ export function useSectionNavigation() {
     setOpenSection(null)
   }
 
-  return { openSection, openSection, closeSection }
+  return { openSection, handleOpenSection, handleCloseSection }
 }

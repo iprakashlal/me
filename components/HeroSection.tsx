@@ -15,15 +15,16 @@ export function HeroSection({ data }: HeroSectionProps) {
 
     if (!frame || !tileSlice || !portfolioPic || !quickInfo) return
 
-    const handleMouseMove = (e: MouseEvent) => {
-      const xAxis = ((window.innerWidth / 2) - e.pageX) / 50
-      const yAxis = ((window.innerHeight / 2) - e.pageY) / 50
+    const handleMouseMove = (e: Event) => {
+      const mouseEvent = e as MouseEvent
+      const xAxis = ((window.innerWidth / 2) - mouseEvent.pageX) / 50
+      const yAxis = ((window.innerHeight / 2) - mouseEvent.pageY) / 50
       ;(tileSlice as HTMLElement).style.transform = `rotateX(${yAxis}deg) rotateY(${xAxis}deg)`
       ;(portfolioPic as HTMLElement).style.transform = `translateZ(100px)`
       ;(quickInfo as HTMLElement).style.transform = `translateZ(15px)`
     }
 
-    const handleMouseLeave = () => {
+    const handleMouseLeave = (e: Event) => {
       ;(tileSlice as HTMLElement).style.transform = `rotateX(0deg) rotateY(0deg)`
       ;(portfolioPic as HTMLElement).style.transform = `translateZ(0px)`
       ;(quickInfo as HTMLElement).style.transform = `translateZ(0px)`
