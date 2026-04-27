@@ -82,15 +82,20 @@ export function Navbar({ data }: NavbarProps) {
               CMS
             </a>
             <ul className="mobile-nav ml-auto">
-              <li className="entity-project-btn nav-item">
-                <p>Projects</p>
-              </li>
-              <li className="entity-skill-btn nav-item">
-                <p>skills</p>
-              </li>
-              <li className="entity-contact-btn nav-item">
-                <p>Contact</p>
-              </li>
+              {data.navigation && data.navigation.map((nav: any) => (
+                <li 
+                  key={nav.id} 
+                  className={`nav-item entity-${nav.id}-btn cursor-pointer`}
+                  onClick={() => {
+                    const section = document.getElementById(nav.sectionId)
+                    if (section) {
+                      section.click()
+                    }
+                  }}
+                >
+                  <p>{nav.label}</p>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

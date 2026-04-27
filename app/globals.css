@@ -63,7 +63,7 @@ body {
 
 /* Navbar styling */
 .navbar {
-  @apply fixed top-0 w-full z-30 transition-all duration-500 pointer-events-none;
+  @apply fixed top-0 w-full z-30 transition-all duration-500 pointer-events-auto;
   padding: 10px;
 }
 
@@ -185,7 +185,15 @@ body {
 
 /* Mobile nav */
 .mobile-nav {
-  @apply hidden;
+  @apply flex list-none gap-6 m-0 p-0 pointer-events-auto;
+}
+
+.nav-item {
+  @apply cursor-pointer transition-all hover:text-primary font-semibold text-sm;
+}
+
+.nav-item p {
+  @apply m-0 p-0;
 }
 
 /* Overlay */
@@ -197,6 +205,25 @@ body {
 /* Loader */
 .loader {
   @apply fixed inset-0 flex items-center justify-center bg-white z-50 text-2xl font-bold;
+  animation: fadeOut 0.5s ease-out 1.5s forwards;
+}
+
+.loader-content {
+  @apply flex flex-col items-center justify-center gap-4;
+}
+
+.spinner {
+  @apply w-12 h-12 border-4 border-gray-300 border-t-primary rounded-full;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
 }
 
 .loader.hide {

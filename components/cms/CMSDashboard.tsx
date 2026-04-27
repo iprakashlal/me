@@ -4,9 +4,10 @@ import { useState } from 'react'
 import { ProjectsManager } from './ProjectsManager'
 import { SkillsManager } from './SkillsManager'
 import { ProfileManager } from './ProfileManager'
+import { MenuManager } from './MenuManager'
 import { Menu, X } from 'lucide-react'
 
-type TabType = 'profile' | 'projects' | 'skills' | 'subskills'
+type TabType = 'profile' | 'projects' | 'skills' | 'subskills' | 'menus'
 
 export function CMSDashboard() {
   const [activeTab, setActiveTab] = useState<TabType>('profile')
@@ -97,6 +98,21 @@ export function CMSDashboard() {
                 Sub Skills
               </button>
             </li>
+            <li>
+              <button
+                onClick={() => {
+                  setActiveTab('menus')
+                  setMobileMenuOpen(false)
+                }}
+                className={`w-full text-left px-4 py-3 rounded-lg transition-colors font-medium ${
+                  activeTab === 'menus'
+                    ? 'bg-primary text-white'
+                    : 'text-gray-700 hover:bg-gray-100'
+                }`}
+              >
+                Navigation Menu
+              </button>
+            </li>
           </ul>
         </nav>
 
@@ -114,6 +130,7 @@ export function CMSDashboard() {
           {activeTab === 'projects' && <ProjectsManager />}
           {activeTab === 'skills' && <SkillsManager type="skills" />}
           {activeTab === 'subskills' && <SkillsManager type="subskills" />}
+          {activeTab === 'menus' && <MenuManager />}
         </main>
       </div>
     </div>

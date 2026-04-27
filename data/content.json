@@ -8,6 +8,23 @@
     "resumePdf": "/docs/Prakash_Lal_v3.0.pdf",
     "vcfFile": "/docs/Prakash_Lal.vcf"
   },
+  "navigation": [
+    {
+      "id": "projects",
+      "label": "Projects",
+      "sectionId": "entityProject"
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "sectionId": "entitySkill"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "sectionId": "entityContact"
+    }
+  ],
   "social": [
     {
       "id": "linkedin",
